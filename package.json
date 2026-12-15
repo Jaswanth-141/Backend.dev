@@ -1,0 +1,28 @@
+{
+  "name": "backend.dev",
+  "version": "1.0.0",
+  "description": "Intro to backend",
+  "homepage": "https://github.com/Jaswanth-141/Backend.dev#readme",
+  "bugs": {
+    "url": "https://github.com/Jaswanth-141/Backend.dev/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jaswanth-141/Backend.dev.git"
+  },
+  "license": "ISC",
+  "author": "Jaswanth",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "nodemon": "^3.1.14"
+  }
+}
